@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+models/*.pkl
+data/*.csv
+dashboards/*.csv
+dashboards/*.pbix
+.DS_Store
+*.log
