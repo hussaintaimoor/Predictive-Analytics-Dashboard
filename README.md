@@ -84,3 +84,17 @@ Import `scored_output.csv` into Power BI (or connect directly via the SQL views 
 ## 📄 License
 
 MIT
+
+---
+
+**Project by:** **Taimoor Hussain**  
+**BS Data Science** | **AI/ML Enthusiast** | **Computer Vision**  
+
+📬 **Connect with Me:**  
+- **LinkedIn:** [linkedin.com/in/taimoor-hussain-421982403](https://www.linkedin.com/in/taimoor-hussain-421982403)  
+- **Email:** taimooranjum800@gmail.com  
+- **GitHub:** [github.com/hussaintaimoor](https://github.com/hussaintaimoor)
+
+---
+
+⭐ *If you find this project useful, please consider giving it a star!* ⭐
