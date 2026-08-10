@@ -1,4 +1,4 @@
-# 📊 Predictive Analytics & BI Dashboard
+# 📊 Predictive Analytics & BI Dashboard:
 
 Automated data-preparation and predictive-modeling pipeline feeding a Power BI
 dashboard, analyzing 100,000+ records for KPI monitoring. Automation of the
